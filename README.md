@@ -13,7 +13,7 @@ This simple Ping tracker will send an event to the client every second and how f
 If a player's Ping exceeds 15 seconds, it will automatically kick the player.
 
 <b>Server Script in <i>ServerScriptService</i>:</b>
-```
+```luau
 --!strict
 
 local PLRS = game:GetService("Players")
@@ -106,7 +106,7 @@ end)
 ```
 
 <b>Client Script in <i>StarterPlayerScripts</i>:</b>
-```
+```luau
 --!strict
 
 local RS = game:GetService("ReplicatedStorage")
